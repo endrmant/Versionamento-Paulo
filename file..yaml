@@ -1,0 +1,20 @@
+name: Criacao de banco de dados mysql 
+
+on: Criar MYSQL
+   plush: Commit
+    branches: [ main ]
+
+
+jobs:
+   gestao_tarefas:
+     runs-on: ubuntu-latest
+     steps:
+      - name:1. Ligar PC
+        run: echo "Ligar o computador"
+
+      - name:2.XAMMP
+        run: echo "Ativar o XAMMP"
+
+      - name:3. Criacao
+        run: echo "Criar banco de dados no phpmyadmin"
+    
